@@ -1,0 +1,72 @@
+#summary Getting Started with mgwt
+#labels Featured
+
+= Basics =
+
+MGWT heavily relies on [http://code.google.com/intl/de-DE/webtoolkit/doc/latest/DevGuideMvpActivitiesAndPlaces.html GWT MVP], [http://code.google.com/intl/de-DE/webtoolkit/doc/latest/DevGuideClientBundle.html ClientBundles], [http://code.google.com/intl/de-DE/webtoolkit/doc/latest/DevGuideLogging.html GWT Logging]. If you don`t know these GWT Basics read them up in the gwt docs. mgwt does not try to replicate GWT functionality, it only adds functionality thats currently missing in the gwt core for mobile development. mgwt alwawys tries to do this in a gwt fashion.
+
+To use mgwt you need to include it in your gwt.xml file. You can also set the user agent property for gwt to safari, because almost any mobile device runs on webkit and mgwt relies on webkit.
+
+{{{
+
+<inherits name="com.googlecode.mgwt.MGWT"/>
+<set-property name="user.agent" value="safari" />
+
+}}}
+
+
+
+= MGWT MVP =
+
+mgwt adds its own ActivityManager (AnimationActivityManager) which can handle page transitions with animations. Therefore it needs an instance of AnimationMapper and an instanceof AnimatableDisplay.
+For every region of your screen you need an AnimatingActivityManager. (Similar to the GWT ActivityManager).
+
+== Animation Mapper ==
+The MGWT ActivityManager relies on an AnimationMapper to provide the animation it needs to execute on a place change. For every possible combination of places you can provide different animations.
+Here is a quick example:
+{{{
+public class PhoneAnimationMapper implements AnimationMapper {
+
+	@Override
+	public Animation getAnimation(Place oldPlace, Place newPlace) {
+		if (oldPlace instanceof AboutPlace && newPlace instanceof HomePlace) {
+			Animation animation = new Animation();
+			animation.setType(Animation.ANIMATION_SLIDE_UP);
+			animation.setDirection(true);
+			return animation;
+		}
+		return DEFAULT_ANIMATION;
+	}
+}
+}}}
+
+
+== Animation Display ==
+Animations are handled differently on different platforms by mgwt. To ensure you don´t get any overhead mgwt uses deferred binding. To get an instance of AnimatableDisplay simply use GWT create:
+{{{
+AnimatableDisplay display = GWT.create(AnimatableDisplay.class);
+}}}
+
+== Basic Example ==
+
+{{{
+
+//create an instance of AnimatableDisplay
+AnimatableDisplay display = GWT.create(AnimatableDisplay.class);
+
+//instanciate your activitymapper
+PhoneActivityMapper appActivityMapper = new PhoneActivityMapper(clientFactory);
+
+//instanciate your animationMapper
+PhoneAnimationMapper appAnimationMapper = new PhoneAnimationMapper();
+
+//setup an activitymanager for the display
+AnimatingActivityManager activityManager = new AnimatingActivityManager(appActivityMapper, appAnimationMapper, clientFactory.getEventBus());
+
+//pass the display to the activity manager
+activityManager.setDisplay(display);
+
+//add the display to the DOM
+RootPanel.get().add(display);
+
+}}}
