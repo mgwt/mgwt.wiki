@@ -20,7 +20,7 @@ In order for mgwt to become available for a GWT compile you need to inherit its 
 
 ## EntryPoint
 
-Here is a simple entry point that show a HelloWorld example using mgwt.
+Here is a simple entry point that shows a HelloWorld example using mgwt.
 
     public class MGWTEntryPoint implements EntryPoint {
       public void onModuleLoad() {
