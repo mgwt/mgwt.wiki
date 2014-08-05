@@ -37,6 +37,6 @@ Here is a simple entry point that shows a HelloWorld example using mgwt.
         rootFlexPanel.add(button);
 
          // animate
-         animationHelper.goTo(rootFlexPanel, Animation.SLIDE);
+         animationHelper.goTo(rootFlexPanel, Animations.SLIDE);
        }
     }
