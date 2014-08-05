@@ -8,7 +8,7 @@ You need to download and place mgwt on your classpath. Download the latest versi
        <dependency>
           <groupId>com.googlecode.mgwt</groupId>
           <artifactId>mgwt</artifactId>
-          <version>2.0.0-m2-alpha</version>
+          <version>2.0.0-beta2</version>
        </dependency>
     </dependencies>
 
