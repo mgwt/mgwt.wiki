@@ -2,13 +2,13 @@
 
 ## Download
 
-You need to download and place mgwt on your classpath. Download the latest version of mgwt [here](http://central.maven.org/maven2/com/googlecode/mgwt/mgwt/2.0.0-m2-alpha/mgwt-2.0.0-m2-alpha.jar) or you can use maven:
+You need to download and place mgwt on your classpath. Download the latest version of mgwt [here](https://github.com/mgwt/mgwt/releases/download/2.0.0-beta3/mgwt-2.0.0-beta3.jar) or you can use maven:
 
     <dependencies>
        <dependency>
           <groupId>com.googlecode.mgwt</groupId>
           <artifactId>mgwt</artifactId>
-          <version>2.0.0-beta2</version>
+          <version>2.0.0-beta3</version>
        </dependency>
     </dependencies>
 
