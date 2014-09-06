@@ -48,20 +48,22 @@ During development you do not want to compile all the permutations, so if you ar
 
 You can also be setting several values at a time:
 
-`&ltset-property name="mgwt.formfactor" value=„tablet, phone“ /&gt;`
+    <set-property name="mgwt.formfactor" value=„tablet, phone“ />
 
 ### Examples:
 If only iPad needs to be supported:
-`&ltset-property name="mgwt.formfactor" value=„tablet“ /&gt;`
-`&ltset-property name="mgwt.density" value=”xhigh“ /&gt;`
-`&ltset-property name="user.agent" value=„Safari“ /&gt;`
+
+    <set-property name="mgwt.formfactor" value="tablet“ />
+    <set-property name="mgwt.density" value=”xhigh“ />
+    <set-property name="user.agent" value="safari“ />
 
 This generates 1 permutatation.
 
 If iPhone and Android phones need to be supported:
-`&ltset-property name="mgwt.formfactor" value=phone“ /&gt;`
-`&ltset-property name="mgwt.density" value=”mid, high, xhigh“ /&gt;`
-`&ltset-property name="user.agent" value=„safari“ /&gt;`
+
+    <set-property name="mgwt.formfactor" value=phone“ />
+    <set-property name="mgwt.density" value=”mid, high, xhigh“ />
+    <set-property name="user.agent" value=„safari“ />
 
 This generates 3 permutations.
 
@@ -70,26 +72,25 @@ This generates 3 permutations.
 Binding properties can be used in different contexts.
 
 Css:
-@if mgwt.formfactor phone {
-  .foo {
-    /* some properties only for phones */
-  }
-}
+
+    @if mgwt.formfactor phone {
+      .foo {
+        /* some properties only for phones */
+      }
+    }
 
 GWT.xml:
 
-`<replace-with class="com.foo.BarDesktopImpl"/>`
-
-  `<when-type-is class="com.foo.Bar" />`
-
-  `<when-property-is name="mgwt.formfactor" value="desktop" />`
-
-`</replace-with>`
+    <replace-with class="com.foo.BarDesktopImpl"/>
+      <when-type-is class="com.foo.Bar" />
+      <when-property-is name="mgwt.formfactor" value="desktop" />
+    </replace-with>
 
 In Java:
-`if(MGWT.getFormFactor().isPhone()) {`
-  `// phone specific code`
-`}`
+
+    if(MGWT.getFormFactor().isPhone()) {
+      // phone specific code
+    }
 
 mgwt.formfactor
 The formfactor property allows you to make different implementations for different device sizes:
@@ -99,17 +100,15 @@ Desktop
 
 The form factor interface give Java code access to these properties.
 
-`public interface FormFactor {`
-  `boolean isPhone();`
+    public interface FormFactor {`
+      boolean isPhone();
+      boolean isTablet();
+      boolean isDesktop();
+    }
 
-  `boolean isTablet();`
-
-  `boolean isDesktop();`
-`}`
-
-`if (MGWT.getFormFactor().isPhone() {`
-  `// phone specific code`
-`}`
+    if (MGWT.getFormFactor().isPhone() {
+      // phone specific code
+    }
 
 
 ## mgwt.density
@@ -125,19 +124,18 @@ By doing this several kilo bytes of download size can be saved for each image wh
 
 The DeviceDensity interface gives Java code access to these properties.
 
-`public interface DeviceDensity {`
-  `boolean isMidDPI();`
-
-  `boolean isXHighDPI();`
-
-  `boolean isHighDPI();`
-`}`
+    public interface DeviceDensity {
+      boolean isMidDPI();
+      boolean isXHighDPI();
+      boolean isHighDPI();
+    }
 
 
 Usage:
-`if (MGWT.getDeviceDensity().isHighDPI()) {`
-  `...`
-`}`
+
+    if (MGWT.getDeviceDensity().isHighDPI()) {
+      ...
+    }
 
 ## user.agent
 This property comes with GWT and can be used to implement browser specific behaviour.
@@ -153,8 +151,8 @@ Compared to binding properties, the GWT compiler doesn’t use configuration pro
 Configuration properties are used to configure the application.
 In mgwt there are two configuration properties:
 
-<set-configuration-property name="mgwt.css" value="pretty" />
-<set-configuration-property name="mgwt.css.inject" value="start" />
+    <set-configuration-property name="mgwt.css" value="pretty" />
+    <set-configuration-property name="mgwt.css.inject" value="start" />
 
 ## mgwt.css
 Setting this property to pretty, tells the compiler to not obfuscate the CSS of the application. This is useful for debugging purposes or to style a application with an external CSS file.
