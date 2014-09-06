@@ -118,7 +118,7 @@ The mgwt density is based on the [device pixel ratio]( http://www.devicepixelrat
 
 
 
-All newer iOS devices have a [device pixel ratio](http://en.wikipedia.org/wiki/Retina_Display) of 2.0. The density property is specifically important on Android devices. Different Android devices have different device pixel ratios.
+All newer iOS devices have a device pixel ratio [called retina display](http://en.wikipedia.org/wiki/Retina_Display) of 2.0. The density property is specifically important on Android devices. Different Android devices have different device pixel ratios.
 One important use case of this property in mgwt 2.0 is to load the correct image size for a specific device ratio. Each image exists in three different sizes and based on the density property the compiler only uses the proper the correct image for that device in the output.
 By doing this several kilo bytes of download size can be saved for each image while displaying the image in the perfect size for each density.
 
