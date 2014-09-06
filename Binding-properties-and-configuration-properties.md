@@ -42,9 +42,9 @@ In case the platform theme is active there is a additional factor of 2 which res
 ## Restricting values for development
 During development you do not want to compile all the permutations, so if you are currently wanting to treat your applicaiton like it is running on a phone you can restrict the values like this:
 
-`<set-property name="mgwt.formfactor" value=”phone“ />`
-`<set-property name="mgwt.density" value=”xhigh“ />`
-`<set-property name="user.agent" value=”safari” />`
+    <set-property name="mgwt.formfactor" value=”phone“ />
+    <set-property name="mgwt.density" value=”xhigh“ />
+    <set-property name="user.agent" value=”safari” />
 
 You can also be setting several values at a time:
 
