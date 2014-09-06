@@ -113,7 +113,7 @@ The form factor interface give Java code access to these properties.
 
 ## mgwt.density
 
-The mgwt densitoy is based on the device pixel ratio [LINK] of a device. Devices having a device pixel ratio bigger than 1.5 are regarded as xhigh. Devices between 1.0 and 1.5 are detected as high and all others are mid.
+The mgwt densitoy is based on the device pixel ratio of a device. Devices having a device pixel ratio bigger than 1.5 are regarded as xhigh. Devices between 1.0 and 1.5 are detected as high and all others are mid.
 
 
 
