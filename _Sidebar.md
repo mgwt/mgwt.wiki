@@ -9,6 +9,7 @@
 **Misc**
 * [UiBinder][uibinder]
 * [Binding & configuration properties][properties]
+* [Set up showcase in IntelliJ][intellij]
 
 [home]: https://github.com/mgwt/mgwt/wiki
 [themes]: https://github.com/mgwt/mgwt/wiki/Default-and-platform-themes
@@ -17,4 +18,4 @@
 [gettingstarted]: https://github.com/mgwt/mgwt/wiki/Getting-started-with-mgwt
 [uibinder]: https://github.com/mgwt/mgwt/wiki/UiBinder
 [properties]: https://github.com/mgwt/mgwt/wiki/Binding-properties-and-configuration-properties
-[uibinder]: https://github.com/mgwt/mgwt/wiki/UiBinder
+[intellij]: https://github.com/mgwt/mgwt/wiki/Set-up-and-run-the-showcase-application-in-intellij-idea-(ultimate)
