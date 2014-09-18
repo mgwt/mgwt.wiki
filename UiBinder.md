@@ -1,4 +1,3 @@
-# UiBinder
 mgwt is well integrated with the gwt UiBinder framework. To use mgwt widgets with UiBinder you have to import the mgwt namespace in your ui.xml files like this:
 
     xmlns:mgwt="urn:import:com.googlecode.mgwt.ui.client.widget"
