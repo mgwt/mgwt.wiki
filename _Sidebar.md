@@ -8,7 +8,7 @@
 
 **Misc
 * [UiBinder][uibinder]
-* [UiBinder][uibinder]
+* [Binding & configuration properties][properties]
 
 [home]: https://github.com/mgwt/mgwt/wiki
 [themes]: https://github.com/mgwt/mgwt/wiki/Default-and-platform-themes
