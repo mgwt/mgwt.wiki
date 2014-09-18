@@ -4,7 +4,7 @@ There are two ways to apply a style/appearance:
 * globally: every widget in the application has a specific appearance as default
 * locally: An appearance can be applied on a single instance by passing it to the constructor. This will override the global appearance
 
-You find details in "Apply an appearance".
+You find details in [Apply an appearance](#apply-an-appearance).
 
 ## Overview
 
