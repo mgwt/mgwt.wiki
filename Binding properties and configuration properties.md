@@ -155,7 +155,7 @@ In mgwt there are two configuration properties:
     <set-configuration-property name="mgwt.css.inject" value="start" />
 
 ## mgwt.css
-Setting this property to pretty, tells the compiler to not obfuscate the CSS of the application. This is useful for debugging purposes or to style a application with an external CSS file.
+Setting this property to pretty, tells the compiler to not obfuscate the CSS of the application. This is useful for debugging purposes or to style an application with an external CSS file.
 
 ## mgwt.css.inject
 If you want to style mgwt with an external stylesheet, you need to keep the injected CssResource from overwriting your styling.
