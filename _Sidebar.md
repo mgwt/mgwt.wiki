@@ -6,7 +6,7 @@
 * [Customizing with the Appearance pattern][appearancepattern]
 * [Flexible box model in mgwt][flexboxmodel]
 
-**Misc
+**Misc**
 * [UiBinder][uibinder]
 * [Binding & configuration properties][properties]
 
