@@ -7,6 +7,7 @@
 * [Flexible box model in mgwt][flexboxmodel]
 
 **Misc**
+* [ImageButton][imagebutton]
 * [UiBinder][uibinder]
 * [Binding & configuration properties][properties]
 * [Set up showcase in IntelliJ][intellij]
@@ -19,3 +20,5 @@
 [uibinder]: https://github.com/mgwt/mgwt/wiki/UiBinder
 [properties]: https://github.com/mgwt/mgwt/wiki/Binding-properties-and-configuration-properties
 [intellij]: https://github.com/mgwt/mgwt/wiki/Set-up-and-run-the-showcase-application-in-intellij-idea-(ultimate)
+[imagebutton]: https://github.com/mgwt/mgwt/wiki/ImageButton
+
