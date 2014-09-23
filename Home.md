@@ -15,12 +15,12 @@ Here are some features:
 * deploy apps to appstores by using gwt-phonegap
 * Licensed under Apache 2.0
 
-That`s what mgwt apps can look like:
+These themes come with mgwt:
 
 Default themes:
 
-<img src="defaulttheming.png" width="700px" />
+<img src="https://github.com/mgwt/mgwt/wiki/defaulttheming.png" width="700px" />
 
 Platform themes:
 
-<img src="platformtheming.png" width="450px" />
+<img src="https://github.com/mgwt/mgwt/wiki/platformtheming.png" width="450px" />
