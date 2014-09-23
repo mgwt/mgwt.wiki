@@ -5,7 +5,7 @@ The appearance pattern was introduced with mgwt 2.0 and replaces the old way of 
 mgwt 2.0 provides a simple and clear default theme that is easily customizable. Also the platform themes for Android and iOS have been updated. Details see [here](Default-and-platform-themes).
 
 ## Added ImageButton and removed HeaderButton
-mgwt 2.0 comes with about 140 buttons with different images. [Here](ImageButtons) are details about how to use them.
+mgwt 2.0 comes with about 140 buttons with different images and with an easy way to customize these images.  [Here](ImageButtons) are details about how to use them.
 
 ## CSS Updater
 The CSS Updater allows applications to change their styling without reloading the application. This gives instant feedback while changing the theme of an mgwt application.
@@ -14,7 +14,13 @@ The CSS Updater allows applications to change their styling without reloading th
 mgwt 2.0 now better supports the flexible box model. Details are [here](Flexible-box-model-in-mgwt)
 
 ## Renamed the class Animation to Animations
-The access to specific animations is now done with Animations.SLIDE instead of Animation.SLIDE.
+The access to specific animations is now done with 
+ 
+    Animations.SLIDE 
+
+instead of 
+
+    Animation.SLIDE
 
 ## AnimationWidget replaces AnimatableDisplay
 Old way:    
