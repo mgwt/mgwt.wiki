@@ -1,3 +1,4 @@
+[mgwt 2.0 Features][mgwt20features]
 **Getting started**
 * [Getting started with mgwt][gettingstarted]
 
@@ -21,4 +22,4 @@
 [properties]: https://github.com/mgwt/mgwt/wiki/Binding-properties-and-configuration-properties
 [intellij]: https://github.com/mgwt/mgwt/wiki/Set-up-and-run-the-showcase-application-in-intellij-idea-(ultimate)
 [imagebutton]: https://github.com/mgwt/mgwt/wiki/ImageButton
-
+[mgwt20features]: https://github.com/mgwt/mgwt/wiki/mgwt-2.0-Features
