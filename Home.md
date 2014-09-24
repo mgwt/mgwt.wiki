@@ -1,4 +1,4 @@
-mgwt is an open-source project started in 2009. It is used by Google and other great companies and is licensed under Apache 2.0.
+mgwt is an open source project started in 2009. It is used by Google and other great companies and is licensed under Apache 2.0.
 
 Building mobile webapps with mgwt is a great way to build cross platform mobile apps in Java. Especially porting your existing GWT apps becomes incredibly easy.
 GWT is an excellent tool for building fast JavaScript apps in Java, but it is missing some key parts for building great mobile apps with it. mgwt closes the gap - mgwt provides mobile widgets, smooth animations, touch support and much more.
