@@ -16,7 +16,7 @@ GWT is an excellent tool for building fast JavaScript apps in Java, but it is mi
 * Licensed under Apache 2.0
 
 
-### Default themes
+### Default theme
 
 <img src="https://github.com/mgwt/mgwt/wiki/defaulttheming.png" width="700px" />
 
