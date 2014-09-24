@@ -1,4 +1,5 @@
 [mgwt 2.0 Features][mgwt20features]
+
 **Getting started**
 * [Getting started with mgwt][gettingstarted]
 
