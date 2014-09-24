@@ -1,7 +1,6 @@
-[mgwt 2.0 Features][mgwt20features]
-
 **Getting started**
 * [Getting started with mgwt][gettingstarted]
+* [mgwt 2.0 Features][mgwt20features]
 
 **Layout and Styling**
 * [Default & Platform themes][themes]
