@@ -16,7 +16,7 @@ A FixedSpacer is a div with a fix width of 60px. The FixedSpacer has the same si
 A typical usecase for FlexSpacer and FixedSpacer: A HeaderPanel has a backbutton on the left and a title which should be centered. To achieve this FlexSpacer and FixedSpacer can be used the following way:
 
     <mgwt:header.HeaderPanel>
-      <mgwt:header.HeaderButton>Back</mgwt:header.HeaderButton>
+      <mgwt:button.image.PreviousitemImageButton>Back</mgwt:button.image.PreviousitemImageButton>
       <mgwt:panel.flex.FlexSpacer/>
       <mgwt:header.HeaderTitle>Title</mgwt:header.HeaderTitle>
       <mgwt:panel.flex.FlexSpacer/>
