@@ -1,7 +1,7 @@
 **Getting started**
 * [mgwt 2.0 Features][mgwt20features]
-* [Run the mgwt showcase][runshowcase]
 * [Getting started with mgwt][gettingstarted]
+* [Run the mgwt showcase][runshowcase]
 
 **Layout and Styling**
 * [Default & Platform themes][themes]
