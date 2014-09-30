@@ -6,7 +6,7 @@ mgwt is tested and runs on:
 * Chrome on iOS
 
 Platforms that mgwt might support in the future:
-* Firefox OS
+* Firefox Desktop
 * Firefox on Android
 * Firefox OS
 * Windows Phone
