@@ -9,6 +9,7 @@
 * [Flexible box model in mgwt][flexboxmodel]
 
 **Misc**
+* [Browser support][browsersupport]
 * [ImageButton][imagebutton]
 * [UiBinder][uibinder]
 * [Binding & configuration properties][properties]
@@ -25,3 +26,4 @@
 [imagebutton]: https://github.com/mgwt/mgwt/wiki/ImageButton
 [mgwt20features]: https://github.com/mgwt/mgwt/wiki/mgwt-2.0-Features
 [runshowcase]: https://github.com/mgwt/mgwt/wiki/Run-the-showcase-project
+[browsersupport]: https://github.com/mgwt/mgwt/wiki/browser-support
