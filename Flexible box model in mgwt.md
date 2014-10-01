@@ -1,4 +1,4 @@
-Before you start reading this, you should know what the flexible box model is and what it is used for.
+Before you start reading this, you should know what the flexible box model is and what it is used for. In case you need a refresher, there are many good articles about it on the web - for example at [CSS tricks](http://css-tricks.com/snippets/css/a-guide-to-flexbox/).
 
 ## FlexPanel
 A FlexPanel is just a div with the property display:flex to enable the flexible box model. That means that from now on all children can be layouted using the flexible box model. The FlexPanel also sets the default orientation to vertical, since this is what is mostly needed on mobile devices.
