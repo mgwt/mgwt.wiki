@@ -2,7 +2,7 @@
 * [mgwt 2.0 Features][mgwt20features]
 * [Getting started with mgwt][gettingstarted]
 * [Run the mgwt showcase][runshowcase]
-* [Setting up Super dev mode][superdevmode]
+* [Setting up Super dev mode with GWT 2.7][superdevmode]
 
 **Layout and Styling**
 * [Default & Platform themes][themes]
