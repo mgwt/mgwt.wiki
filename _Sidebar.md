@@ -2,6 +2,7 @@
 * [mgwt 2.0 Features][mgwt20features]
 * [Getting started with mgwt][gettingstarted]
 * [Run the mgwt showcase][runshowcase]
+* [Super dev mode][superdevmode]
 
 **Layout and Styling**
 * [Default & Platform themes][themes]
@@ -27,3 +28,4 @@
 [mgwt20features]: https://github.com/mgwt/mgwt/wiki/mgwt-2.0-Features
 [runshowcase]: https://github.com/mgwt/mgwt/wiki/Run-the-showcase-project
 [browsersupport]: https://github.com/mgwt/mgwt/wiki/browser-support
+[superdevmode]: https://github.com/mgwt/mgwt/wiki/Set-up-Super-dev-mode-with-GWT-2.7
