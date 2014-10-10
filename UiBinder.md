@@ -2,7 +2,7 @@ mgwt is well integrated with the gwt UiBinder framework. To use mgwt widgets wit
 
     xmlns:mgwt="urn:import:com.googlecode.mgwt.ui.client.widget"
 
-After importing the namespace the scrollPanel for example can be used like this:1
+After importing the namespace the scrollPanel for example can be used like this:
 
     <mgwt:panel.scroll.ScrollPanel>
 
