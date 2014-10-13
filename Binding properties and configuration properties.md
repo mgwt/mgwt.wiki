@@ -61,9 +61,9 @@ This generates 1 permutatation.
 
 If iPhone and Android phones need to be supported:
 
-    <set-property name="mgwt.formfactor" value=phone“ />
+    <set-property name="mgwt.formfactor" value=”phone“ />
     <set-property name="mgwt.density" value=”mid, high, xhigh“ />
-    <set-property name="user.agent" value=„safari“ />
+    <set-property name="user.agent" value=”safari“ />
 
 This generates 3 permutations.
 
