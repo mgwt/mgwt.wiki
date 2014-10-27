@@ -1,7 +1,7 @@
 To use SuperDevMode together with PhoneGap following setup needs to be done:
 
 
-1. Copy follwing JavaScript file into your www folder: 
+1. Copy following JavaScript file into your www folder: 
 
         gwt-phonegap-sdm.js
 
