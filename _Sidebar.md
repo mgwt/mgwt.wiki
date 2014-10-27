@@ -3,6 +3,7 @@
 * [Getting started with mgwt][gettingstarted]
 * [Run the mgwt showcase][runshowcase]
 * [Setting up Super dev mode with GWT 2.7][superdevmode]
+* [Setting up Super dev mode with gwt-phonegap][superdevmode_phonegap]
 
 **Layout and Styling**
 * [Default & Platform themes][themes]
@@ -29,3 +30,4 @@
 [runshowcase]: https://github.com/mgwt/mgwt/wiki/Run-the-showcase-project
 [browsersupport]: https://github.com/mgwt/mgwt/wiki/browser-support
 [superdevmode]: https://github.com/mgwt/mgwt/wiki/Set-up-Super-dev-mode-with-GWT-2.7
+[superdevmode_phonegap]: https://github.com/mgwt/mgwt/wiki/SuperDevMode-with-PhoneGap
