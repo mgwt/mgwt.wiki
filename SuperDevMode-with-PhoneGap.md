@@ -28,3 +28,5 @@ If you have done this you can simply reload the application by putting a button 
         Window.Location.reload();
 
 With this setup you just need to press the refresh button and your application gets recompiled.
+
+Another method is to use Phonegap's developer app, as described on: http://app.phonegap.com/ . With this method, changing any file in phonegap's www/index.html would trigger a reload on your phone, which will in turn trigger an SDM recompile.
