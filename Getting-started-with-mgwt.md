@@ -2,7 +2,7 @@
 
 ## Download
 
-You need to download and place mgwt on your classpath. Download the latest version of mgwt [here](https://github.com/mgwt/mgwt/releases/download/2.0.0-rc1/mgwt-2.0.0-rc1.jar) or you can use maven:
+You need to download and place mgwt on your classpath. Download the latest version of mgwt [here](https://github.com/mgwt/mgwt/releases/download/2.0.0/mgwt-2.0.0.jar) or you can use maven:
 
     <dependencies>
        <dependency>
